@@ -26,6 +26,24 @@ The search loads one chunk per try, prefers chunks that already exist, and does 
 - **Claims.** Only GriefPrevention is supported. If it's installed but its claims can't be read, nobody is moved.
 - **First chest.** GriefPrevention, not Homesteader, decides whether placing the starter chest creates a claim.
 
+## Works with
+
+**Requires**
+
+Requires nothing else.
+
+**Works with**
+
+None of these are needed for Homesteader to work.
+
+- **Multiverse-Core**: loads first, so its worlds are there when Homesteader looks.
+- **Multiverse-Inventories**: lets it read the inventory groups.
+- **GriefPrevention**: keeps landings away from claims.
+
+**Required by**
+
+Nothing requires it.
+
 ## Install
 
 1. Put `Homesteader-<version>.jar` in `plugins/`. Multiverse-Inventories and GriefPrevention are optional.
