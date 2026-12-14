@@ -117,4 +117,4 @@ What the suite can't show: a real client's view of a landing, and how long chunk
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL 3.0 only (GPL-3.0-only). Copyright (C) 2026 EXTANT APE. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Releases before this change were MIT and stay MIT.
