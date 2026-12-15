@@ -45,6 +45,7 @@ tasks.test {
 tasks.jar {
     archiveBaseName.set("Homesteader")
     from("LICENSE")
+    from("NOTICE")
 }
 
 tasks.withType<JavaCompile>().configureEach {
